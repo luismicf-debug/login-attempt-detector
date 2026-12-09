@@ -1,0 +1,9 @@
+[project]
+name = "login-attempt-detector"
+version = "0.1.0"
+description = "Defensive SOC-style authentication log analyzer (portfolio project)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
